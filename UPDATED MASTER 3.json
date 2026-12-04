@@ -156273,7 +156273,7 @@
     "Brand": "AVENT",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/e1d76e1e46c24d93a9adac56002a4f26?$png$&wid=1200&hei=630",
     "GTIN": [
       "8710103907770"
     ]
@@ -156299,7 +156299,7 @@
     "Brand": "AVENT",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/e1d76e1e46c24d93a9adac56002a4f26?$png$&wid=1200&hei=630",
     "GTIN": [
       "8710103907688"
     ]
@@ -156325,7 +156325,7 @@
     "Brand": "AVENT",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/8cd5ea3040fe411ea528b2660099cb4a?$png$&wid=1200&hei=630",
     "GTIN": [
       "8710103993698"
     ]
@@ -156351,7 +156351,7 @@
     "Brand": "AVENT",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/8cd5ea3040fe411ea528b2660099cb4a?$png$&wid=1200&hei=630",
     "GTIN": [
       "8710103993704"
     ]
@@ -156377,7 +156377,7 @@
     "Brand": "AVENT",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/868adc9406b1492c9bfeb16a0093efd8?$png$&wid=1200&hei=630",
     "GTIN": [
       "8720689039215"
     ]
@@ -156403,7 +156403,7 @@
     "Brand": "AVENT",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/868adc9406b1492c9bfeb16a0093efd8?$png$&wid=1200&hei=630",
     "GTIN": [
       "8720689039116"
     ]
@@ -162074,7 +162074,7 @@
     "Brand": "APPLIED NUTRITION",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://api.se-7en.com/media/offer-images/nahdi/58/5824db47d37ba397e6abe922ca19b31549deea5bdc487bcbb218da21ccc2ad99.webp",
     "GTIN": [
       "634158780691"
     ]
@@ -198604,7 +198604,7 @@
     "Brand": "RELIFE",
     "Manufacture": null,
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://api.se-7en.com/media/offer-images/almujtama/c5/c5ec1eb07fe3e16ae0486c2d0a722f820f60eccd2a6701e769cf056c97a00896.webp",
     "GTIN": []
   },
   {
@@ -480271,7 +480271,7 @@
     "Brand": "AVENT",
     "Manufacture": "PHILIPS-AV",
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/8f514d1441234cc2b9b6ac54012d053b?$png$&wid=1200&hei=630",
     "GTIN": [
       "8710103610908"
     ]
@@ -480297,7 +480297,7 @@
     "Brand": "AVENT",
     "Manufacture": "PHILIPS-AV",
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://images.philips.com/is/image/philipsconsumer/73b933bd418e4a71b64bac54012cb03e?$png$&wid=1200&hei=630",
     "GTIN": [
       "8710103610762"
     ]
@@ -632009,7 +632009,7 @@
     "Brand": "C-RONZ",
     "Manufacture": "RONZAC",
     "Vendor Name": null,
-    "itemurl": "No Image",
+    "itemurl": "https://ronzac.com/wp-content/uploads/97-C-Ronz-vit-C-1000-mg-20-eff-tablet.png",
     "GTIN": []
   },
   {
@@ -743938,6 +743938,102 @@
     "Manufacture": "LICOO",
     "Vendor Name": "LICOO",
     "itemurl": "No Image",
+    "GTIN": []
+  },
+  {
+    "Code": "514805",
+    "Item Description": "AVENE XERACALM NUTRSHOWER CREAM 500ML",
+    "أسم المنتج": "أفين زيركالم كريم استحمام مغذي 500 مل",
+    "Item Class": "COSMETICS",
+    "Prime List Class": "Diamond",
+    "PL Status": "Diamond New",
+    "Category Level A": "SKIN CARE",
+    "Category Level B": "MEDICATED COSMETICS",
+    "Category Level C": "MEDICATED COSMETICS",
+    "Category Level D": "",
+    "Category Level E": "",
+    "Item Range": "Standard",
+    "Create Date": "2026-12-04",
+    "Unit Price": 0,
+    "Currency": "SAR",
+    "House Brand": "No",
+    "Own Brand": "No",
+    "Brand": "AVENE",
+    "Manufacture": "PIERRE FABRE",
+    "Vendor Name": "PIERRE FABRE",
+    "itemurl": "https://cosmetis.com/media/catalog/product/cache/2eccd27f5640edac147c3242aff39315/a/v/avenexeracalmnutritioncremeduche500ml.jpg",
+    "GTIN": []
+  },
+  {
+    "Code": "514806",
+    "Item Description": "AVENE CICALFATE+ REST SERUM 30ML",
+    "أسم المنتج": "أفين سيكالفيت بلس سيروم مرمم 30 مل",
+    "Item Class": "COSMETICS",
+    "Prime List Class": "Diamond",
+    "PL Status": "Diamond New",
+    "Category Level A": "SKIN CARE",
+    "Category Level B": "MEDICATED COSMETICS",
+    "Category Level C": "MEDICATED COSMETICS",
+    "Category Level D": "",
+    "Category Level E": "",
+    "Item Range": "Standard",
+    "Create Date": "2026-12-04",
+    "Unit Price": 0,
+    "Currency": "SAR",
+    "House Brand": "No",
+    "Own Brand": "No",
+    "Brand": "AVENE",
+    "Manufacture": "PIERRE FABRE",
+    "Vendor Name": "PIERRE FABRE",
+    "itemurl": "https://www.caretobeauty.com/cdn-cgi/image/w=1200,h=1200,f=auto/media/catalog/product/a/v/avene-cicalfate-intensive-repairing-serum-30ml.jpg",
+    "GTIN": []
+  },
+  {
+    "Code": "514808",
+    "Item Description": "AVENE CLEANAN MAT AQUA-GEL 50ML",
+    "أسم المنتج": "أفين كلينانس أكوا جل مطفئ للمعة 50 مل",
+    "Item Class": "COSMETICS",
+    "Prime List Class": "Diamond",
+    "PL Status": "Diamond New",
+    "Category Level A": "SKIN CARE",
+    "Category Level B": "MEDICATED COSMETICS",
+    "Category Level C": "MEDICATED COSMETICS",
+    "Category Level D": "",
+    "Category Level E": "",
+    "Item Range": "Standard",
+    "Create Date": "2026-12-04",
+    "Unit Price": 0,
+    "Currency": "SAR",
+    "House Brand": "No",
+    "Own Brand": "No",
+    "Brand": "AVENE",
+    "Manufacture": "PIERRE FABRE",
+    "Vendor Name": "PIERRE FABRE",
+    "itemurl": "https://media-pierre-fabre.wedia-group.com/api/wedia/dam/transform/u5wa3z31qn5secp3cjodnoab9y96jxy3b16384y/out?t=resize&height=400",
+    "GTIN": []
+  },
+  {
+    "Code": "514825",
+    "Item Description": "AVENE VIT ACTIV CG RAD CREAM 50ML",
+    "أسم المنتج": "أفين فيتامين أكتيف سي جي كريم إشراقة 50 مل",
+    "Item Class": "COSMETICS",
+    "Prime List Class": "Diamond",
+    "PL Status": "Diamond New",
+    "Category Level A": "SKIN CARE",
+    "Category Level B": "MEDICATED COSMETICS",
+    "Category Level C": "MEDICATED COSMETICS",
+    "Category Level D": "",
+    "Category Level E": "",
+    "Item Range": "Standard",
+    "Create Date": "2026-12-04",
+    "Unit Price": 0,
+    "Currency": "SAR",
+    "House Brand": "No",
+    "Own Brand": "No",
+    "Brand": "AVENE",
+    "Manufacture": "PIERRE FABRE",
+    "Vendor Name": "PIERRE FABRE",
+    "itemurl": "https://api.se-7en.com/media/offer-images/nahdi/8e/8e0d82147e7bdeaa37a92b387d3b555775955e96385f9330edfe190f991a2207.webp",
     "GTIN": []
   }
 ]
