@@ -5678,5 +5678,16 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-06T09:00:17.025Z"
+  },
+  "793150468232": {
+    "gtin": "793150468232",
+    "code": "106855",
+    "nameAr": "جافلين مساج اتش سي 150 مل",
+    "nameEn": "JAVELINE MASSAGE EMULGEL H.C 150 ML",
+    "brand": "JAVELINE",
+    "activeIngredient": "",
+    "unitPrice": 65.95,
+    "imageUrl": "https://stgprevapi.al-dawaa.com/medias/%D8%AC%D8%A7%D9%81%D9%84%D9%8A%D9%86-%D9%85%D8%B3%D8%A7%D8%AC-%D8%A7%D9%8A%D9%85%D9%88%D9%84%D8%AC%D9%84-%D9%84%D8%A7%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B6%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%B5%D9%84-150-%D9%85%D9%84_0_1200.webp?context=bWFzdGVyfGltYWdlc3w4NTI4MnxpbWFnZS93ZWJwfGFHRTJMMmd4WkM4NU56STROREV5TURrd016azRMekV3TmpnMU5WOHdYMkZ5WHpFeU1EQlhlREV5TURCSVgxZEZRbEF1ZDJWaWNBfDQ2OGE1ZTJkYzU4NzJhOTQ2YzJlZTc4ZGQ1NWFhOGUxYmUyMjNjMTE2MzdlMDZmMzEyM2FlZWIwZjBmMWY2NDk",
+    "addedAt": "2026-12-06T10:20:32.855Z"
   }
 }
