@@ -1154,6 +1154,17 @@
     "imageUrl": "",
     "addedAt": "2026-11-24T14:30:58.458Z"
   },
+  "502802": {
+    "gtin": "502802",
+    "code": "808",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T13:12:29.623Z"
+  },
   "502821": {
     "gtin": "502821",
     "code": "502821",
@@ -4438,14 +4449,14 @@
   },
   "http://www.aldawaa.com": {
     "gtin": "http://www.aldawaa.com",
-    "code": "ডডড",
+    "code": "Vvvv",
     "nameAr": "",
     "nameEn": "",
     "brand": "",
     "activeIngredient": "",
     "unitPrice": 0,
     "imageUrl": "",
-    "addedAt": "2026-11-24T06:23:02.646Z"
+    "addedAt": "2026-11-15T11:38:37.194Z"
   },
   "760706553728": {
     "gtin": "760706553728",
