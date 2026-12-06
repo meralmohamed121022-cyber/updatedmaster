@@ -197,6 +197,17 @@
     "imageUrl": "",
     "addedAt": "2026-11-24T14:18:50.342Z"
   },
+  "202095": {
+    "gtin": "202095",
+    "code": "Offer check",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T16:44:59.073Z"
+  },
   "202201": {
     "gtin": "202201",
     "code": "202201",
@@ -1483,6 +1494,17 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-11-25T13:14:44.317Z"
+  },
+  "511543": {
+    "gtin": "511543",
+    "code": "Offer",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T16:45:16.447Z"
   },
   "511910": {
     "gtin": "511910",
@@ -5733,5 +5755,16 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-06T13:50:12.927Z"
+  },
+  "4005808919093": {
+    "gtin": "4005808919093",
+    "code": "Offer check",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T16:51:17.108Z"
   }
 }
