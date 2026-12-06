@@ -5623,5 +5623,16 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-06T05:32:23.190Z"
+  },
+  "https://ksaenjoy.com/ar/": {
+    "gtin": "https://ksaenjoy.com/ar/",
+    "code": "229609",
+    "nameAr": "جهاز الضغط الإيجابي المستمرعادي",
+    "nameEn": "PHILIPS CPAP DORMA 200",
+    "brand": "PHILIPS",
+    "activeIngredient": "",
+    "unitPrice": 3737.5,
+    "imageUrl": "https://api.se-7en.com/media/offer-images/united/46/464670f01da9764fb7c41fe8b4c833b32483be1a9d92e7e1fa0210106e35490d.webp",
+    "addedAt": "2026-12-06T07:16:51.559Z"
   }
 }
