@@ -4438,14 +4438,14 @@
   },
   "http://www.aldawaa.com": {
     "gtin": "http://www.aldawaa.com",
-    "code": "Vvvv",
+    "code": "ডডড",
     "nameAr": "",
     "nameEn": "",
     "brand": "",
     "activeIngredient": "",
     "unitPrice": 0,
     "imageUrl": "",
-    "addedAt": "2026-11-15T11:38:37.194Z"
+    "addedAt": "2026-11-24T06:23:02.646Z"
   },
   "760706553728": {
     "gtin": "760706553728",
@@ -5637,13 +5637,35 @@
   },
   "https://ksaenjoy.com/ar/": {
     "gtin": "https://ksaenjoy.com/ar/",
-    "code": "229609",
-    "nameAr": "جهاز الضغط الإيجابي المستمرعادي",
-    "nameEn": "PHILIPS CPAP DORMA 200",
-    "brand": "PHILIPS",
+    "code": "Hgfhbffvbj",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
     "activeIngredient": "",
-    "unitPrice": 3737.5,
-    "imageUrl": "https://api.se-7en.com/media/offer-images/united/46/464670f01da9764fb7c41fe8b4c833b32483be1a9d92e7e1fa0210106e35490d.webp",
-    "addedAt": "2026-12-06T07:16:51.559Z"
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T07:17:29.634Z"
+  },
+  "6286511000102": {
+    "gtin": "6286511000102",
+    "code": "Gfbngfvb",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T07:17:06.308Z"
+  },
+  "6291109122975": {
+    "gtin": "6291109122975",
+    "code": "Ksjednn",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T08:51:46.246Z"
   }
 }
