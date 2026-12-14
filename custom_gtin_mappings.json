@@ -2474,6 +2474,17 @@
     "imageUrl": "",
     "addedAt": "2026-11-08T23:56:12.838Z"
   },
+  "93579100": {
+    "gtin": "93579100",
+    "code": "101841",
+    "nameAr": "كيو في واش250 مل",
+    "nameEn": "QV WASH 250 ML",
+    "brand": "QV",
+    "activeIngredient": "",
+    "unitPrice": 71,
+    "imageUrl": "https://stgprevapi.al-dawaa.com/medias/%D9%83%D9%8A%D9%88%D9%81%D9%89-%D8%BA%D8%B3%D9%88%D9%84-%D8%B1%D9%8A%D9%81%D8%B1%D9%8A%D8%B4-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D9%84%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D8%A9-250-%D9%85%D9%84_0_1200.webp?context=bWFzdGVyfGltYWdlc3w2MzY2NHxpbWFnZS93ZWJwfGFHSXlMMmd4WlM4NU56UXdPVGs1TURrNE16azRMekV3TVRnME1WOHdYMkZ5WHpFeU1EQlhlREV5TURCSVgxZEZRbEF1ZDJWaWNBfGZhYzI1ZDZlNWY2Y2QzMTk4NWU1M2MxYzQ1NTk0OTkyZjNhMGQ5NGQzZjFjNzcxYWFiNjhkYWNlMzY3OThjY2Q",
+    "addedAt": "2026-12-14T15:46:17.828Z"
+  },
   "93579117": {
     "gtin": "93579117",
     "code": "225903",
