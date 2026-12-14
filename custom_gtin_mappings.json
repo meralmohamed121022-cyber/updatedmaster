@@ -4680,14 +4680,14 @@
   },
   "http://www.aldawaa.com": {
     "gtin": "http://www.aldawaa.com",
-    "code": "Vvvv",
+    "code": "ডডড",
     "nameAr": "",
     "nameEn": "",
     "brand": "",
     "activeIngredient": "",
     "unitPrice": 0,
     "imageUrl": "",
-    "addedAt": "2026-11-15T11:38:37.194Z"
+    "addedAt": "2026-11-24T06:23:02.646Z"
   },
   "760706553728": {
     "gtin": "760706553728",
@@ -5879,14 +5879,14 @@
   },
   "https://ksaenjoy.com/ar/": {
     "gtin": "https://ksaenjoy.com/ar/",
-    "code": "229609",
-    "nameAr": "جهاز الضغط الإيجابي المستمرعادي",
-    "nameEn": "PHILIPS CPAP DORMA 200",
-    "brand": "PHILIPS",
+    "code": "Hgfhbffvbj",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
     "activeIngredient": "",
-    "unitPrice": 3737.5,
-    "imageUrl": "https://api.se-7en.com/media/offer-images/united/46/464670f01da9764fb7c41fe8b4c833b32483be1a9d92e7e1fa0210106e35490d.webp",
-    "addedAt": "2026-12-06T07:16:51.559Z"
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-06T07:17:29.634Z"
   },
   "6286511000102": {
     "gtin": "6286511000102",
@@ -6041,5 +6041,16 @@
     "unitPrice": 125,
     "imageUrl": "https://stgprevapi.al-dawaa.com/medias/%D9%83%D9%8A%D9%88%D9%81%D9%89-%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%AC%D8%AF%D8%AF-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A%D9%86-%D9%84%D9%84%D9%87%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%AE%D8%A7%D8%AA-30-%D8%AC%D9%85_0_1200.webp?context=bWFzdGVyfGltYWdlc3w0MzIyNnxpbWFnZS93ZWJwfGFESXdMMmhrWWk4NU56UXdPVFl5TlRJNU16RXdMekV3TVRnek5WOHdYMkZ5WHpFeU1EQlhlREV5TURCSVgxZEZRbEF1ZDJWaWNBfGMwMDExOGNkOThiMzk2NWI4NTYyYmJiZjgzM2Q1YzVhYzM2NzQ0ODRhZTNkYWNhZTFlZDgzMzRmZjA3OGU3ZjY",
     "addedAt": "2026-12-14T10:16:04.207Z"
+  },
+  "http://www.facebook.com/freshdays": {
+    "gtin": "http://www.facebook.com/freshdays",
+    "code": "Gvdcv",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-14T12:32:26.129Z"
   }
 }
