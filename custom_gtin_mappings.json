@@ -5964,5 +5964,16 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-10T19:30:45.866Z"
+  },
+  "6281006424449": {
+    "gtin": "6281006424449",
+    "code": "6281006424449",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-14T06:22:53.431Z"
   }
 }
