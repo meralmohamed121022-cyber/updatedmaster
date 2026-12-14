@@ -6096,5 +6096,16 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-14T16:39:07.815Z"
+  },
+  "8006530048361": {
+    "gtin": "8006530048361",
+    "code": "8006530048361",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-14T17:04:26.824Z"
   }
 }
