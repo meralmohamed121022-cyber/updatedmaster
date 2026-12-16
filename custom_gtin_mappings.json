@@ -1264,6 +1264,17 @@
     "imageUrl": "",
     "addedAt": "2026-12-10T07:41:09.490Z"
   },
+  "300715": {
+    "gtin": "300715",
+    "code": "300715",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:28:05.761Z"
+  },
   "300896": {
     "gtin": "300896",
     "code": "300896",
@@ -1285,6 +1296,17 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-10T07:41:42.147Z"
+  },
+  "301001": {
+    "gtin": "301001",
+    "code": "301001",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:28:58.694Z"
   },
   "322375": {
     "gtin": "322375",
