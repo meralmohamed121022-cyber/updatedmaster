@@ -1253,6 +1253,39 @@
     "imageUrl": "",
     "addedAt": "2026-11-24T14:17:13.593Z"
   },
+  "300058": {
+    "gtin": "300058",
+    "code": "300058",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-10T07:41:09.490Z"
+  },
+  "300896": {
+    "gtin": "300896",
+    "code": "300896",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:27:46.870Z"
+  },
+  "300973": {
+    "gtin": "300973",
+    "code": "300973",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-10T07:41:42.147Z"
+  },
   "322375": {
     "gtin": "322375",
     "code": "502375",
@@ -1296,6 +1329,17 @@
     "unitPrice": 85,
     "imageUrl": "https://stgprevapi.al-dawaa.com/medias/%D8%AA%D9%88%D8%AF%D9%8A%D8%B2-%D8%AD%D9%81%D8%A7%D8%B6%D8%A7%D8%AA-%D8%A7%D8%B7%D9%81%D8%A7%D9%84-%D9%83%D9%84%D9%88%D8%AA-%D8%B9%D8%A8%D9%88%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%85%D9%82%D8%A7%D8%B3-4-814-%D9%83%D8%AC%D9%85-66-%D9%82%D8%B7%D8%B9%D8%A9_0_1200.webp?context=bWFzdGVyfGltYWdlc3wxMDIyMDR8aW1hZ2Uvd2VicHxhRFJqTDJnek1pODVOekUyTlRNM05EVTROekU0THpRd01UVTJPVjh3WDJGeVh6RXlNREJYZURFeU1EQklYMWRGUWxBdWQyVmljQXxhOWUxZDY4MTRjZDAwNDZhYmMwNmIzZWM0MmQxYTNhZDBlYmU4MWE3MDg0NDZlODdlY2ZhMzZkYjAxYmQ0MmQ4",
     "addedAt": "2026-11-15T20:55:21.130Z"
+  },
+  "401570": {
+    "gtin": "401570",
+    "code": "401570",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-11-24T15:23:44.253Z"
   },
   "401764": {
     "gtin": "401764",
