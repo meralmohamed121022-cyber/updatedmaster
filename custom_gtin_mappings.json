@@ -1264,6 +1264,39 @@
     "imageUrl": "",
     "addedAt": "2026-12-10T07:41:09.490Z"
   },
+  "300541": {
+    "gtin": "300541",
+    "code": "300541",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:30:15.315Z"
+  },
+  "300601": {
+    "gtin": "300601",
+    "code": "300601",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:29:56.600Z"
+  },
+  "300633": {
+    "gtin": "300633",
+    "code": "300633",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:29:41.926Z"
+  },
   "300715": {
     "gtin": "300715",
     "code": "300715",
@@ -1296,6 +1329,17 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-10T07:41:42.147Z"
+  },
+  "300977": {
+    "gtin": "300977",
+    "code": "300977",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-16T06:29:21.592Z"
   },
   "301001": {
     "gtin": "301001",
