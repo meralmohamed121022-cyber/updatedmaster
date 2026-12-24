@@ -6261,5 +6261,16 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-24T09:08:20.757Z"
+  },
+  "8006530097864": {
+    "gtin": "8006530097864",
+    "code": "259734",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-24T15:19:56.052Z"
   }
 }
