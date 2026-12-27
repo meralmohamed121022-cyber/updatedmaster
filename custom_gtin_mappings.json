@@ -6547,5 +6547,38 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-27T21:09:34.816Z"
+  },
+  "6281006618749": {
+    "gtin": "6281006618749",
+    "code": "245271",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:10:00.345Z"
+  },
+  "6281006484061": {
+    "gtin": "6281006484061",
+    "code": "204868",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:10:26.221Z"
+  },
+  "6281006484443": {
+    "gtin": "6281006484443",
+    "code": "204879",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:10:50.605Z"
   }
 }
