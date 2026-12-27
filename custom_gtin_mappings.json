@@ -6393,5 +6393,126 @@
     "unitPrice": 0,
     "imageUrl": "",
     "addedAt": "2026-12-27T20:56:51.388Z"
+  },
+  "4103040147271": {
+    "gtin": "4103040147271",
+    "code": "207943",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T20:58:24.391Z"
+  },
+  "5000146980353": {
+    "gtin": "5000146980353",
+    "code": "208639",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T20:59:37.400Z"
+  },
+  "6286511001581": {
+    "gtin": "6286511001581",
+    "code": "246087",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:00:41.682Z"
+  },
+  "6291107913063": {
+    "gtin": "6291107913063",
+    "code": "246252",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:01:37.796Z"
+  },
+  "6291107913032": {
+    "gtin": "6291107913032",
+    "code": "231884",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:02:06.070Z"
+  },
+  "9310379000183": {
+    "gtin": "9310379000183",
+    "code": "243227",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:02:26.665Z"
+  },
+  "5000146055853": {
+    "gtin": "5000146055853",
+    "code": "208650",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:03:23.439Z"
+  },
+  "6286511001482": {
+    "gtin": "6286511001482",
+    "code": "246089",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:03:51.244Z"
+  },
+  "6286511001567": {
+    "gtin": "6286511001567",
+    "code": "246094",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:04:26.861Z"
+  },
+  "6295120021590": {
+    "gtin": "6295120021590",
+    "code": "213856",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:07:48.411Z"
+  },
+  "6001106298548": {
+    "gtin": "6001106298548",
+    "code": "201921",
+    "nameAr": "",
+    "nameEn": "",
+    "brand": "",
+    "activeIngredient": "",
+    "unitPrice": 0,
+    "imageUrl": "",
+    "addedAt": "2026-12-27T21:08:13.719Z"
   }
 }
